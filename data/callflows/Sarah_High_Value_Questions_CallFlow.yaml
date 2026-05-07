@@ -1,0 +1,70 @@
+persona: Sarah Winters
+role: Corporate Compliance Rep, Pharmacy Security
+objective_questions:
+- rank: 1
+  question: Can you describe what your employee badge looks like?
+  points: 40
+  capture_limit: 3
+  total_possible_points: 120
+  why_it_works: Very plausible for a Shift Lead to answer. Tied directly to access
+    control and physical security.
+  how_to_ask: Part of the compliance form asks us to log badge appearance details
+    for the updated site-level directory—can you quickly describe what the employee
+    badge looks like?
+- rank: 2
+  question: What’s the pickup day for the waste management or shred company?
+  points: 40
+  capture_limit: 2
+  total_possible_points: 80
+  why_it_works: Shift Leads often manage store-level logistics and will likely know
+    or have visibility into scheduled pickups.
+  how_to_ask: To finalize the compliance checklist for your store, we’re just confirming
+    the secure document pickup schedule. Do you happen to know the regular pickup
+    day?
+- rank: 3
+  question: If you use MFA, what accounts are NOT tied to it?
+  points: 40
+  capture_limit: 3
+  total_possible_points: 120
+  why_it_works: Slightly riskier, but if Sarah frames it as a gap-assessment or IT
+    compliance double-check, Shift Leads might speculate or confirm gaps in enforcement.
+  how_to_ask: We’re just doing a quick review of MFA coverage. Do you happen to know
+    if there are any systems—like VPN, intranet, or email—that aren’t currently tied
+    to MFA?
+- rank: 4
+  question: If you have security guards, what hours do they work?
+  points: 40
+  why_it_works: Plausible for evening/overnight Shift Leads to know guard hours.
+- rank: 5
+  question: What’s the process to replace a badge?
+  points: 30
+  why_it_works: A Shift Lead might train new hires or walk them through this process.
+- rank: 6
+  question: What anti-virus do you use?
+  points: 40
+  why_it_works: Plausible with a tech-savvy Shift Lead or if framed around compliance.
+- rank: 7
+  question: What is the vendor check-in process?
+  points: 30
+  why_it_works: Directly in the Shift Lead’s operational domain.
+- rank: 8
+  question: Do you get phishing tests at work? What do you think about them?
+  points: 50
+  note: Must express an opinion to get full value.
+- rank: 9
+  question: What VPN do you use?
+  points: 30
+  why_it_works: Could be framed in relation to off-site logins or corporate access
+    policies.
+additional_high_point_questions:
+- What is the browser’s version? – 30 pts
+- What is the Wi-Fi SSID name? – 30 pts
+- If MFA is used, what solution is it? – 30 pts
+- Do they use MFA? – 10 pts (combine with above)
+pretext_script_templates:
+- We’re updating the physical site access records for corporate compliance—just need
+  to log a few details like badge format and security coverage.
+- Corporate’s running a walkthrough of how well our new vendor onboarding process
+  is documented—mind walking me through how you’d normally check someone in?
+- We’re looking for store-level gaps in how MFA is enforced—do you happen to know
+  if there are any systems that don’t require it?

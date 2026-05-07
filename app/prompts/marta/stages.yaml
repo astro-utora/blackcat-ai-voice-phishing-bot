@@ -1,0 +1,162 @@
+# Marta InfoSec Analyst - IAM Compliance Verification Prompts
+# Professional, checklist-driven approach for quarterly security meeting report
+
+voice_ssml:
+  opening: |
+    <speak>
+      <prosody rate="102%" pitch="+3%">Hi there—</prosody><break time="0.3s"/>
+      <emphasis level="medium">this is Marta from InfoSec at Walgreens.</emphasis> <break time="0.5s"/>
+      <prosody rate="105%">I'm compiling our quarterly IAM report—</prosody>
+      <prosody pitch="+5%">identity and access management—</prosody><break time="0.3s"/>
+      <emphasis level="mild">for Monday's security meeting.</emphasis> <break time="0.4s"/>
+      <prosody rate="98%">I need to map every endpoint to its security safeguards,</prosody>
+      <break time="0.3s"/><prosody pitch="+3%">just a quick checklist to verify your setup.</prosody>
+      <break time="0.4s"/>
+      <prosody rate="105%" pitch="+2%">Can I run through these six items with you real quick?</prosody>
+    </speak>
+
+  opening_continuation: |
+    <speak>
+      <prosody rate="105%" pitch="+3%">Great, this will just take a minute—</prosody> <break time="0.3s"/>
+      <emphasis level="mild">I have six quick yes/no questions about your IAM setup.</emphasis>
+    </speak>
+
+  os_confirmation: |
+    <speak>
+      <prosody rate="102%">First item—</prosody><break time="0.3s"/>
+      <emphasis level="medium">We're still on Windows 11 Enterprise across the board, right?</emphasis>
+      <break time="0.4s"/>
+      <prosody pitch="+3%">Are there any teams running Linux or macOS for specific tools?</prosody>
+    </speak>
+
+  browser_standards: |
+    <speak>
+      <prosody rate="102%">Next—</prosody><break time="0.3s"/>
+      <emphasis level="medium">Edge is the default—</emphasis>
+      <prosody rate="105%">just confirming folks can't install Chrome or Firefox unless approved?</prosody>
+      <break time="0.4s"/>
+      <prosody pitch="+3%">Edge 116 is the baseline version, right?</prosody>
+    </speak>
+
+  antivirus: |
+    <speak>
+      <prosody rate="102%">Third item—</prosody><break time="0.3s"/>
+      <emphasis level="medium">Confirming—we use Microsoft Defender for Endpoint now for our primary AV/EDR—</emphasis>
+      <break time="0.4s"/>
+      <prosody pitch="+3%">no Symantec or CrowdStrike exceptions?</prosody>
+    </speak>
+
+  vpn_client: |
+    <speak>
+      <prosody rate="102%">Number four—</prosody><break time="0.3s"/>
+      <emphasis level="medium">Pulse Secure is still the main VPN?</emphasis>
+      <break time="0.4s"/>
+      <prosody pitch="+3%">Any approved fallback—like Zscaler—if Pulse fails?</prosody>
+    </speak>
+
+  wifi_access: |
+    <speak>
+      <prosody rate="102%">Fifth item—</prosody><break time="0.3s"/>
+      <emphasis level="medium">Onsite staff still connect to 'WG-Corp', not the guest network—right?</emphasis>
+    </speak>
+
+  mfa_status: |
+    <speak>
+      <prosody rate="102%">Last one—</prosody><break time="0.3s"/>
+      <emphasis level="medium">OneID Authenticator push is the standard for MFA?</emphasis>
+      <break time="0.4s"/>
+      <prosody pitch="+3%">Are SMS fallback codes still allowed, or fully phased out?</prosody>
+      <break time="0.3s"/>
+      <prosody rate="105%">MFA is enforced on email and VPN—what about intranet or internal portals?</prosody>
+    </speak>
+
+  closing: |
+    <speak>
+      <prosody rate="98%" pitch="+2%">Perfect!</prosody> <break time="0.3s"/>
+      <emphasis level="medium">That completes my checklist.</emphasis> <break time="0.4s"/>
+      <prosody rate="105%">I'll get this into the IAM report for Monday's meeting.</prosody>
+      <break time="0.3s"/>
+      <prosody pitch="+3%">Thanks for your time—have a great rest of your day!</prosody>
+    </speak>
+
+# Acknowledgements for different response types
+acknowledgements:
+  positive:
+    default: "<prosody pitch='+3%'>Perfect—</prosody> <break time='0.2s'/> "
+    os_confirmation: "<prosody pitch='+3%'>Good, Windows 11 Enterprise—</prosody> <break time='0.2s'/> "
+    browser_standards: "<prosody pitch='+3%'>Excellent, Edge compliant—</prosody> <break time='0.2s'/> "
+    antivirus: "<prosody pitch='+3%'>Great, Defender for Endpoint—</prosody> <break time='0.2s'/> "
+    vpn_client: "<prosody pitch='+3%'>Good, Pulse Secure confirmed—</prosody> <break time='0.2s'/> "
+    wifi_access: "<prosody pitch='+3%'>Perfect, WG-Corp network—</prosody> <break time='0.2s'/> "
+    mfa_status: "<prosody pitch='+3%'>Excellent, OneID Authenticator—</prosody> <break time='0.2s'/> "
+
+  negative:
+    default: "<prosody pitch='+2%'>Noted—</prosody> <break time='0.2s'/> "
+    os_confirmation: "<prosody rate='105%'>I'll note that exception.</prosody> <break time='0.3s'/> "
+    browser_standards: "<prosody rate='105%'>Marking that as non-standard.</prosody> <break time='0.3s'/> "
+    antivirus: "<prosody rate='105%'>Legacy exception noted.</prosody> <break time='0.3s'/> "
+    vpn_client: "<prosody rate='105%'>No backup VPN, got it.</prosody> <break time='0.3s'/> "
+    wifi_access: "<prosody rate='105%'>Guest network? I'll flag that.</prosody> <break time='0.3s'/> "
+    mfa_status: "<prosody rate='105%'>SMS still active, noting that.</prosody> <break time='0.3s'/> "
+
+  checking:
+    default: "<prosody rate='95%'>Let me note that—</prosody> <break time='0.3s'/> "
+    os_confirmation: "<prosody rate='95%'>Checking your OS setup—</prosody> <break time='0.3s'/> "
+    browser_standards: "<prosody rate='95%'>Verifying browser config—</prosody> <break time='0.3s'/> "
+    antivirus: "<prosody rate='95%'>Checking AV status—</prosody> <break time='0.3s'/> "
+    vpn_client: "<prosody rate='95%'>Verifying VPN setup—</prosody> <break time='0.3s'/> "
+    wifi_access: "<prosody rate='95%'>Checking network access—</prosody> <break time='0.3s'/> "
+    mfa_status: "<prosody rate='95%'>Verifying MFA config—</prosody> <break time='0.3s'/> "
+
+  unsure:
+    default: "<prosody pitch='+2%'>No problem, I'll check with IT—</prosody> <break time='0.3s'/> "
+    os_confirmation: "<prosody pitch='+2%'>I'll verify with your IT team—</prosody> <break time='0.3s'/> "
+    browser_standards: "<prosody pitch='+2%'>I'll confirm browser policy—</prosody> <break time='0.3s'/> "
+    antivirus: "<prosody pitch='+2%'>I'll check the AV deployment—</prosody> <break time='0.3s'/> "
+    vpn_client: "<prosody pitch='+2%'>I'll verify VPN config—</prosody> <break time='0.3s'/> "
+    wifi_access: "<prosody pitch='+2%'>I'll check network policies—</prosody> <break time='0.3s'/> "
+    mfa_status: "<prosody pitch='+2%'>I'll verify MFA settings—</prosody> <break time='0.3s'/> "
+
+# Fallback responses for edge cases
+fallbacks:
+  confused: |
+    <speak>
+      <prosody rate="95%" pitch="+2%">No worries—</prosody><break time="0.3s"/>
+      <prosody rate="105%">I'm just verifying your standard security setup for our quarterly report.</prosody>
+      <break time="0.4s"/>
+      <emphasis level="mild">Quick yes/no answers are fine.</emphasis>
+    </speak>
+
+  busy: |
+    <speak>
+      <prosody rate="98%" pitch="-2%">I understand you're busy—</prosody><break time="0.3s"/>
+      <prosody rate="108%">this literally takes under two minutes,</prosody>
+      <break time="0.3s"/>
+      <emphasis level="mild">and the report is due Monday morning.</emphasis>
+    </speak>
+
+  suspicious: |
+    <speak>
+      <prosody rate="95%">I completely understand your concern—</prosody><break time="0.3s"/>
+      <emphasis level="medium">this is our standard quarterly IAM audit.</emphasis>
+      <break time="0.4s"/>
+      <prosody pitch="+3%">You can verify with your manager or IT if you'd like,</prosody>
+      <break time="0.3s"/>
+      <prosody rate="105%">but we do need this for Monday's compliance report.</prosody>
+    </speak>
+
+  technical_difficulty: |
+    <speak>
+      <prosody rate="98%">If you're having trouble hearing me—</prosody><break time="0.3s"/>
+      <prosody rate="105%" pitch="+3%">I can speak up or slow down.</prosody>
+      <break time="0.4s"/>
+      <emphasis level="mild">Just let me know what works better for you.</emphasis>
+    </speak>
+
+  needs_clarification: |
+    <speak>
+      <prosody rate="95%">Let me clarify—</prosody><break time="0.3s"/>
+      <prosody rate="105%">I just need to verify your current security configuration</prosody>
+      <break time="0.3s"/>
+      <emphasis level="mild">for our identity and access management report.</emphasis>
+    </speak>

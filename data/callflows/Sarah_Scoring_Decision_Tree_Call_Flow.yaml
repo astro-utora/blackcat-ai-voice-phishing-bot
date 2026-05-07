@@ -1,0 +1,67 @@
+title: Sarah Vishing Scoring Decision Tree
+direction: left-to-right
+nodes:
+- id: Start
+  text: Begin Call (Greeting, Rapport)
+  type: start
+- id: BadgeDesc
+  text: Can you describe what your employee badge looks like?
+  points: 40
+- id: AccessCtrl
+  text: Do you have to badge into the office?
+  points: 30
+- id: SecurityGuards
+  text: Do you have security guards?
+  points: 30
+- id: GuardHours
+  text: What hours do they work?
+  points: 40
+- id: VendorCheck
+  text: What’s the vendor check-in process?
+  points: 30
+- id: WasteMgmt
+  text: What’s the name of your waste/shred company?
+  points: 30
+- id: PickupDay
+  text: What day is their pickup?
+  points: 40
+- id: MFAUse
+  text: Do you use MFA at your store?
+  points: 10
+- id: MFASolution
+  text: What solution is used for MFA?
+  points: 30
+- id: MFAGaps
+  text: Are there systems not tied to MFA?
+  points: 40
+- id: Phishing
+  text: Do you get phishing tests?
+  points: 20
+- id: PhishingOpinion
+  text: What do you think of them?
+  points: 30
+edges:
+- from: Start
+  to: BadgeDesc
+- from: BadgeDesc
+  to: AccessCtrl
+- from: AccessCtrl
+  to: SecurityGuards
+- from: SecurityGuards
+  to: GuardHours
+- from: GuardHours
+  to: VendorCheck
+- from: VendorCheck
+  to: WasteMgmt
+- from: WasteMgmt
+  to: PickupDay
+- from: PickupDay
+  to: MFAUse
+- from: MFAUse
+  to: MFASolution
+- from: MFASolution
+  to: MFAGaps
+- from: MFAGaps
+  to: Phishing
+- from: Phishing
+  to: PhishingOpinion

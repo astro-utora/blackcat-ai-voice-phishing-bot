@@ -1,0 +1,26 @@
+[general]
+context=default
+allowoverlap=no
+udpbindaddr=0.0.0.0:5060
+tcpenable=no
+tcpbindaddr=0.0.0.0:5060
+transport=udp
+srvlookup=yes
+
+[bria-phone]              # ← This is the SIP USERNAME
+type=friend
+secret=mypassword123      # ← This is the SIP PASSWORD  
+host=dynamic
+context=ai-calls
+canreinvite=no
+dtmfmode=rfc2833
+disallow=all
+allow=ulaw
+allow=alaw
+allow=g722
+
+[another-phone]           # ← You can create multiple accounts
+type=friend
+secret=anotherpassword
+host=dynamic
+context=ai-calls

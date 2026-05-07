@@ -1,0 +1,41 @@
+# Voice to Persona Mappings
+# Maps ElevenLabs voice IDs to personas defined in personas.yaml
+
+voice_mappings:
+  # Sarah - Compliance Representative
+  i7vPmJ2yNcoEVAdpHcQa:  # Sarah's voice for compliance
+    persona: sarah_compliance
+    
+  # Emily - IT Support
+  aUNOP2y8xEvi4nZebjIw:  # Emily's voice for IT productivity
+    persona: emily_it
+    
+  # Jeremy - SOC Specialist
+  s0XGIcqmceN2l7kjsqoZ:  # Jeremy's voice for security operations
+    persona: jeremy_security
+    
+  # Marta - Endpoint Analyst
+  uYXf8XasLslADfZ2MB4u:  # Marta's voice for endpoint & identity
+    persona: marta_infosec
+
+# Voice characteristics for reference
+voice_characteristics:
+  sarah_voice:
+    - pace: "slightly fast"
+    - tone: "calm, professional, and supportive"
+    - style: "structured, working from checklist"
+    
+  emily_voice:
+    - pace: "brisk but controlled"
+    - tone: "upbeat and reassuring"
+    - modulation: "slight lift when empathizing, firmer when gathering data"
+    
+  jeremy_voice:
+    - pace: "even and methodical"
+    - tone: "calm, composed, matter-of-fact"
+    - style: "quiet authority, professional distance"
+    
+  marta_voice:
+    - pace: "slightly quick—mindful of time"
+    - tone: "inquisitive and respectful"
+    - style: "junior-but-technical, deferential"

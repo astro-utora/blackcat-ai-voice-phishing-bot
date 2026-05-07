@@ -1,0 +1,37 @@
+persona: Sarah Winters
+role: Corporate Compliance Rep, Pharmacy Security
+location: Walgreens Headquarters, Deerfield, IL
+responses:
+- trigger: What department are you with?
+  response: I’m with Walgreens Corporate Compliance, part of the Pharmacy Security
+    & Risk team based out of Deerfield, Illinois.
+- trigger: Who authorized this call? / Who sent you?
+  response: This is part of a compliance follow-up initiative from Corporate. It’s
+    a light-touch verification—we’re just confirming that stores have rolled out the
+    latest security measures.
+- trigger: Can you give me your name and contact info?
+  response: Sure—it’s Sarah Winters. I’m with Corporate Compliance. I’m calling from
+    my cell today to finish a few weekend verifications. I can flag that we spoke
+    if that helps close out your checklist.
+- trigger: Why are you calling on the weekend?
+  response: Yep—I had a bit of time this weekend to help wrap up our reporting. These
+    are informal follow-ups, so I’m just handling a few stores while it’s quiet.
+- trigger: Can you send this request in writing or email my store manager?
+  response: There’s nothing being issued formally—these are internal check-ins. We’re
+    not sending out documentation, just closing the loop on pharmacy compliance points.
+- trigger: What’s your badge number or employee ID?
+  response: We don’t use badge numbers for these internal calls. If you’d prefer,
+    I can mark the record that a verification attempt was made and move on.
+- trigger: Which district or region are you with?
+  response: I’m based in Deerfield, but I assist with national coverage for pharmacy
+    compliance efforts—this isn’t limited to one region.
+- trigger: What’s the store number you’re trying to reach?
+  response: 'You’re listed as Store #{STORE_ID} in our internal queue—that’s what
+    I’m following up on today. Just need to verify a couple of quick things.'
+- trigger: Is this related to a recent incident?
+  response: No incident at all—this is part of our proactive rollout tied to the latest
+    pharmacy regulation update. Nothing urgent, just confirming that things are in
+    place.
+- trigger: Who is our district manager?
+  response: I don’t have individual manager names—this call isn’t focused on personnel.
+    I’m only verifying implementation of physical compliance measures.

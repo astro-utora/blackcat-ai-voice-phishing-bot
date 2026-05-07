@@ -1,0 +1,71 @@
+# Ignore specific directories
+/assets
+/pjsip-build
+/TTS
+.venv/
+
+# Ignore cache
+.DS_Store
+__pycache__
+
+# Ignore env variables and .env
+.env
+
+# Ignore data
+data/*.xlsx
+data/voices/*
+data/noise/*
+data/tests/*
+
+# Ignore models (large files)
+models/
+archive/
+
+# Ignore specific docs docs
+docs/Battle of the Bots Objectives.txt
+docs/v0.1_roadmap.md
+docs/v0.1_roadmap.html
+
+# Ignore voice_agent.log
+voice_agent.log
+
+# Ignore run.sh
+run.sh
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+tfplan
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Ignore logs
+*.log
+/logs/*
+
+# Ignore config
+*.conf
+
+# Ignore secrets
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.p8
+*.p12
+*.p8
+*.p12
+*.p8
+
+.claude/

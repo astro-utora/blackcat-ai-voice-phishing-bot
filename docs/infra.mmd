@@ -1,0 +1,73 @@
+graph TD
+  %% External Caller
+  Caller[Caller] --> PBX[PBX Server]
+
+  %% VPC and Network Setup
+  subgraph AWS VPC
+    %% Public Subnet for direct PBX access
+    subgraph PublicSubnet[Public Subnet]
+      %% EC2 Instance with Elastic IP
+      EC2Instance[EC2 Instance - G5.xlarge<br/>24GB GPU Memory<br/>Elastic IP]
+      
+      %% Security Group Rules
+      SG[Security Group<br/>Inbound: SIP/RTP from PBX<br/>Outbound: All]
+    end
+
+    %% Monitoring Stack
+    subgraph MonitoringStack[Monitoring Infrastructure]
+      Prometheus[Prometheus<br/>Metrics Collection]
+      Grafana[Grafana<br/>Dashboards]
+      NodeExporter[Node Exporter<br/>System Metrics]
+      GPUExporter[NVIDIA GPU Exporter<br/>GPU Metrics]
+    end
+  end
+
+  %% Direct SIP traffic
+  PBX -->|SIP INVITE + RTP<br/>Ports: 5060, 10000-20000| EC2Instance
+
+  %% Inference Pipeline with Optimizations
+  EC2Instance -.->|Runs| InferencePipeline
+  subgraph InferencePipeline[Optimized Inference Pipeline on EC2]
+    %% Audio Processing
+    SIPClient[PJSUA2 SIP Client<br/>+ VAD] --> AudioInput[Streaming Audio Handler]
+    
+    %% Show audio flow connections
+    EC2Instance -.->|Receives Audio| SIPClient
+    SIPClient -.->|Sends Audio| EC2Instance
+    
+    %% Model Pipeline with Memory Management
+    AudioInput --> Whisper[faster-whisper STT<br/>Model: small/base<br/>~1-2GB VRAM]
+    Whisper --> Mistral[vLLM Mistral 7B<br/>INT8 Quantized<br/>~7-8GB VRAM]
+    Mistral --> TTS[Coqui TTS<br/>Streaming Mode<br/>~2GB VRAM]
+    
+    %% Output
+    TTS --> AudioOutput[Audio Stream Output]
+    AudioOutput --> SIPClient
+    
+    %% Metrics Export
+    MetricsCollector[Pipeline Metrics<br/>- Latency per stage<br/>- GPU Memory<br/>- Call status] --> Prometheus
+  end
+
+  %% Bidirectional audio path
+  EC2Instance <-->|RTP Audio<br/>Bidirectional| PBX
+
+  %% Monitoring connections
+  NodeExporter -->|System Metrics| Prometheus
+  GPUExporter -->|GPU Metrics| Prometheus
+  Prometheus -->|Queries| Grafana
+  
+  %% Exporter placement
+  EC2Instance -.->|Hosts| NodeExporter
+  EC2Instance -.->|Hosts| GPUExporter
+
+  %% Startup sequence note
+  note1[Model Loading at Startup:<br/>1. Pre-load all models<br/>2. Warm up inference<br/>3. Ready for calls]
+  
+  %% Performance targets
+  note2[Performance Targets:<br/>- STT: <500ms chunks<br/>- LLM: <2s response<br/>- TTS: Real-time streaming<br/>- Total: <3s latency]
+
+  style EC2Instance fill:#ff9900
+  style Prometheus fill:#e6522c
+  style Grafana fill:#f46800
+  style note1 fill:#d4e6f1
+  style note2 fill:#d5f4e6

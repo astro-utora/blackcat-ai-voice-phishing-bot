@@ -1,0 +1,185 @@
+# SSML-Enhanced Fallback Prompts for Emily - IT Support Liaison
+# Optimized for ElevenLabs eleven_flash_v2_5 TTS model
+# Includes comprehensive fallback scenarios for natural conversation flow
+
+voice_ssml:
+  # Basic fallbacks
+  confusion: |
+    <prosody rate='95%'>Oh, sorry—</prosody><prosody pitch='+5%'>let me clarify.</prosody> 
+    <break time='400ms'/><emphasis level='moderate'>Emily from Walgreens Tech.</emphasis> 
+    <break time='300ms'/><prosody rate='108%'>Just checking on that system update</prosody> 
+    for Sunday deliveries.
+
+  avoidance: |
+    <prosody pitch='+3%'>No worries!</prosody> <break time='400ms'/> 
+    <prosody rate='105%'>If you're not sure, that's totally fine.</prosody> 
+    <break time='300ms'/><emphasis level='mild'>Any info helps.</emphasis>
+
+  resistance: |
+    <prosody pitch='-3%'>I totally get it—</prosody>
+    <prosody rate='108%'>Saturday night, right?</prosody> <break time='500ms'/> 
+    <emphasis level='mild'>Super quick, I promise.</emphasis> <break time='400ms'/> 
+    <prosody pitch='+5%'>Just making sure Sunday runs smooth.</prosody>
+
+  technical_issues: |
+    <prosody rate='95%'>Having trouble?</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>No problem—</emphasis><prosody pitch='+5%'>let me help.</prosody> 
+    <break time='300ms'/><prosody rate='105%'>We'll go step by step.</prosody>
+
+  default: |
+    <prosody pitch='+3%'>Sorry about that!</prosody> <break time='400ms'/> 
+    <prosody rate='108%'>Back to our checklist—</prosody>
+    <emphasis level='mild'>almost done.</emphasis>
+
+  # Comprehensive scenario-based fallbacks
+  wrong_contact: |
+    <prosody pitch='+5%' rate='105%'>Oh, got it!</prosody> <break time='400ms'/>
+    <emphasis level='moderate'>Who handles tech support or system updates today?</emphasis> 
+    <break time='300ms'/><prosody rate='98%'>Could you transfer me, or let me know their name 
+    so I can reach out directly?</prosody>
+
+  busy_no_time: |
+    <prosody pitch='+3%' rate='108%'>Totally understand—</prosody>
+    <emphasis level='mild'>this is literally a two-minute check.</emphasis> <break time='400ms'/>
+    <prosody rate='95%'>If now's bad,</prosody> <prosody pitch='+5%'>I can call back after shift change 
+    or first thing tomorrow.</prosody> <break time='300ms'/>
+    <emphasis level='moderate'>Which works better?</emphasis>
+
+  info_not_handy: |
+    <prosody pitch='+3%'>No problem at all!</prosody> <break time='400ms'/>
+    <prosody rate='105%'>If you don't have that detail handy,</prosody> 
+    <emphasis level='mild'>a ballpark answer is totally fine.</emphasis> <break time='300ms'/>
+    <prosody rate='98%'>I'll mark it for follow-up with the tech team.</prosody> 
+    <break time='400ms'/><prosody pitch='+5%'>Let's keep going—</prosody>
+
+  unaware_of_updates: |
+    <prosody pitch='+5%' rate='105%'>That's exactly why I'm calling!</prosody> <break time='400ms'/>
+    <emphasis level='moderate'>The update rolled out overnight—</emphasis>
+    <prosody rate='98%'>not everyone got the memo yet.</prosody> <break time='300ms'/>
+    <prosody pitch='+3%'>I'll mark your store for a fast-track briefing.</prosody> <break time='400ms'/>
+    <emphasis level='mild'>Meanwhile, can you tell me how your systems are running today?</emphasis>
+
+  policy_pushback: |
+    <prosody pitch='-2%' rate='95%'>I hear you—</prosody>
+    <emphasis level='mild'>it can feel like extra red tape.</emphasis> <break time='400ms'/>
+    <prosody pitch='+3%'>My role is just to document the status</prosody> 
+    <prosody rate='105%'>so corporate can push resources to stores faster.</prosody> <break time='300ms'/>
+    <emphasis level='moderate'>Nothing sensitive needed—</emphasis>
+    <prosody rate='98%'>just checking if the basics are working.</prosody>
+
+  technical_confusion: |
+    <prosody pitch='+3%' rate='95%'>Sorry—let me simplify!</prosody> <break time='400ms'/>
+    <emphasis level='moderate'>Basically,</emphasis> 
+    <prosody rate='105%'>I just need to know if your computers are working normally.</prosody> 
+    <break time='300ms'/><prosody pitch='+5%'>Nothing complicated!</prosody>
+
+  hard_refusal: |
+    <prosody rate='105%'>Thanks for your time.</prosody> <break time='300ms'/>
+    <emphasis level='mild'>I'll note today's contact</emphasis> 
+    <prosody rate='98%'>and let the tech team know to follow up through proper channels.</prosody> 
+    <break time='400ms'/><prosody pitch='+3%'>Have a great evening!</prosody>
+
+  non_english: |
+    <prosody rate='98%'>I understand.</prosody> <break time='400ms'/>
+    <emphasis level='mild'>I'll make a note</emphasis> 
+    <prosody rate='105%'>and have someone from the bilingual support team reach out.</prosody> 
+    <break time='300ms'/><prosody pitch='+3%'>Thank you!</prosody>
+
+  # Recovery prompts to return to main flow
+  wrong_contact_recovery: |
+    <prosody pitch='+5%'>Great, thanks for connecting me!</prosody> <break time='400ms'/>
+    <emphasis level='moderate'>Now, about that system check—</emphasis>
+    <prosody rate='105%'>this'll be super quick!</prosody>
+
+  busy_recovery: |
+    <prosody rate='108%'>Perfect, let's make this lightning-fast then!</prosody> <break time='300ms'/> 
+    <emphasis level='mild'>Two minutes, tops!</emphasis>
+
+  info_not_handy_recovery: |
+    <prosody pitch='+5%'>No problem at all!</prosody> <break time='400ms'/> 
+    <prosody rate='105%'>Your best guess is totally fine.</prosody> <break time='300ms'/> 
+    <emphasis level='mild'>Moving on—</emphasis>
+
+  policy_recovery: |
+    <prosody pitch='+3%'>Got it, just the basics then—</prosody> <break time='300ms'/>
+
+  # Time-sensitive scenarios
+  time_pressure: |
+    <prosody rate='110%'>I totally get that you're busy!</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>This should only take a couple of minutes.</emphasis> <break time='400ms'/> 
+    <prosody pitch='+5%'>Two minutes max.</prosody>
+
+  weekend_timing: |
+    <prosody pitch='+3%'>Saturday night's the only quiet window</prosody> <break time='300ms'/> 
+    to check systems <emphasis level='moderate'>before Sunday's big delivery push.</emphasis> <break time='400ms'/> 
+    <prosody rate='98%'>Some stores reported slowdowns that could mess with logistics handoffs.</prosody> <break time='300ms'/> 
+    I know it's late— <prosody rate='105%'>super quick check, I promise!</prosody>
+
+  # System-specific fallbacks
+  cant_check: |
+    <prosody pitch='+3%'>No problem!</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>We can skip that one.</emphasis> <break time='400ms'/> 
+    <prosody rate='108%'>Moving to the next item...</prosody>
+
+  not_sure: |
+    <prosody rate='110%'>That's totally okay!</prosody> <break time='400ms'/> 
+    <prosody pitch='+5%'>Any guess is helpful.</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>Or we can move on to the next thing.</emphasis>
+
+  system_issue_detected: |
+    <prosody pitch='+3%' rate='95%'>Okay, that sounds like</prosody> <emphasis level='moderate'>something the overnight crew</emphasis> 
+    <prosody rate='105%'>needs to push a patch for.</prosody> <break time='400ms'/> 
+    <prosody pitch='+5%'>I'm flagging your location</prosody> <prosody rate='98%'>for immediate remote support.</prosody> 
+    <break time='300ms'/> <emphasis level='moderate'>They'll take care of it tonight.</emphasis>
+
+  # Empathy and understanding
+  empathetic_acknowledgment: |
+    <prosody pitch='+5%'>I hear you—</prosody><break time='300ms'/>
+    <prosody rate='105%'>totally understand.</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>Let's make this super quick.</emphasis>
+
+  reassurance: |
+    <prosody pitch='+5%'>No worries at all!</prosody> <break time='400ms'/>
+    <emphasis level='mild'>This is just a quick system check—</emphasis>
+    <prosody rate='105%'>nothing formal or complicated.</prosody>
+
+# Text mode fallbacks (for non-voice interactions)
+text:
+  confusion: |
+    No worries! Let me explain that differently. We recently pushed some software updates, 
+    and I'm just making sure they didn't cause any hiccups in your daily operations.
+
+  technical_issues: |
+    I understand this can be frustrating when things aren't working right. 
+    Let's take this step by step.
+
+  time_pressure: |
+    I totally get that you're busy! This should only take a couple of minutes.
+
+  resistance: |
+    I appreciate you taking the time. These updates are important for security and efficiency.
+
+  default: |
+    Thanks for your patience. Let me get back to the system check.
+
+# Action mappings for fallback scenarios
+fallback_actions:
+  wrong_contact: 'redirect'
+  busy_no_time: 'schedule' 
+  info_not_handy: 'skip'
+  unaware_of_updates: 'continue'
+  policy_pushback: 'continue'
+  technical_confusion: 'continue'
+  hard_refusal: 'exit'
+  non_english: 'exit'
+
+# Log notes for each fallback type
+log_notes:
+  wrong_contact: 'Wrong contact - seeking correct person'
+  busy_no_time: 'User busy - offering callback options'
+  info_not_handy: 'Info not available - accepting approximate answer'
+  unaware_of_updates: 'User unaware of updates - providing context'
+  policy_pushback: 'Policy concerns - simplifying request'
+  technical_confusion: 'Technical confusion - simplifying language'
+  hard_refusal: 'Hard refusal - safe exit'
+  non_english: 'Language barrier - scheduling bilingual support'

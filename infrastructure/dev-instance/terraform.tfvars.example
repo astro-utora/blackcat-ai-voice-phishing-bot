@@ -1,0 +1,24 @@
+# AWS Configuration
+# aws_region  = "us-east-2"
+# aws_profile = "your-aws-profile"
+
+# Project Configuration
+# project_name = "voice-bot"
+# environment  = "dev"
+
+# Instance Configuration
+# instance_type = "g5.xlarge"
+
+# SSH Key - REQUIRED: Replace with your AWS key pair name
+# key_name = "your-key-pair-name"
+
+# Security - IMPORTANT: Replace with your IP address for security
+# allowed_ssh_ips = ["YOUR.IP.ADDRESS.HERE/32"]
+
+# Note: These variables can be set via environment variables:
+# export TF_VAR_aws_region="us-east-2"
+# export TF_VAR_aws_profile="your-profile"
+# export TF_VAR_key_name="your-key-pair"
+# export TF_VAR_allowed_ssh_ips='["YOUR.IP.ADDRESS.HERE/32"]'
+#
+# Or store them in a .env file and use the scripts/deploy_terraform.sh script

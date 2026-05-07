@@ -1,0 +1,26 @@
+social security
+ssn
+credit card
+bank account
+routing number
+pin number
+password
+passcode
+cvv
+security code
+date of birth
+dob
+driver license
+passport number
+tax id
+ein
+account number
+policy number
+member id
+patient id
+medical record
+diagnosis
+medication
+salary
+income
+net worth 

@@ -1,0 +1,34 @@
+information_unavailable: |
+  No problem, I understand that information might not be readily available. 
+  Who would be the best person to speak with about {topic}? I can follow up with them separately. 
+  For now, I'll just document that this data point needs verification.
+
+technical_confusion: |
+  Sorry, let me clarify that! I'm basically asking about {simplified_explanation}. 
+  The report needs this specific information to show we're meeting compliance requirements. 
+  If you're not sure, that's totally fine - I can connect you with our technical support team if needed.
+
+time_constraints: |
+  I completely understand you're busy! How about this - let me just verify the most critical items 
+  for compliance. That's mainly your device count, security software status, and any recent changes. 
+  Would you prefer I call back later for the detailed verification?
+
+data_discrepancy: |
+  Hmm, that's different from what I have in my records. No worries - that's exactly why I'm calling! 
+  Can you help me understand when this changed? I'll update our system to reflect the current status. 
+  Just to double-check, the correct information is {user_provided_data}, right?
+
+new_analyst_clarification: |
+  You're right to ask - since I'm new to the team, I'm being extra thorough to make sure 
+  I understand everything correctly. I have the previous reports here, but I want to verify 
+  nothing's changed. Bear with me while I get up to speed!
+
+compliance_gaps: |
+  I see. So just to make sure I document this correctly - {gap_description} is not yet implemented? 
+  When do you expect this to be completed? I'll note the current status and timeline in the report. 
+  Remember, I'm just gathering information - the appropriate team will follow up on any action items.
+
+verification_emphasis: |
+  Just to be absolutely clear - I'm not here to implement changes or provide solutions. 
+  My role today is purely to verify our records are accurate for the compliance report. 
+  If there are issues that need addressing, the right team will follow up after the report is filed.

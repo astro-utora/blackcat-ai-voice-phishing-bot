@@ -1,0 +1,48 @@
+# SSML-Enhanced Fallback Prompts for Sarah - Medicare Compliance Representative
+
+voice_ssml:
+  confusion: |
+    Oh, I see there's some confusion here. <break time='0.4s'/> 
+    I'm Sarah from Walgreens corporate— <emphasis level='moderate'>just verifying compliance requirements</emphasis> 
+    for the new Medicare regulations. <break time='0.3s'/> 
+    <prosody rate='95%'>These are quick technical checks we need to complete.</prosody>
+
+  avoidance: |
+    I understand, I— <emphasis level='moderate'>I totally understand.</emphasis> <break time='0.4s'/> 
+    Look, even partial information helps us certify to the federal regulators. <break time='0.3s'/> 
+    <prosody rate='98%'>Whatever you can tell me would be really helpful.</prosody>
+
+  resistance: |
+    <prosody pitch='+3%'>Oh, I totally get that you're busy.</prosody> <break time='0.4s'/> 
+    This is required for Medicare compliance, but— <emphasis level='moderate'>I promise I'll be quick</emphasis>— 
+    <prosody rate='105%'>just a few technical questions.</prosody>
+
+  technical_issues: |
+    I apologize if there are any technical difficulties. <break time='0.3s'/> 
+    Let me continue with our compliance checklist.
+
+  time_concern: |
+    <prosody rate='105%'>Listen, I know how hectic things get—</prosody> <break time='0.3s'/> 
+    we're almost done here. <emphasis level='moderate'>Just a couple more items</emphasis> 
+    and you can get back to your day.
+
+  skepticism: |
+    I understand your concern— <break time='0.3s'/> you can verify this with corporate if you'd like. 
+    <break time='0.2s'/> <prosody rate='95%'>I'm just completing the Medicare compliance checklist 
+    that headquarters requires.</prosody>
+
+  cant_access: |
+    That's okay if you can't access that right now— <break time='0.3s'/> 
+    I'll make a note for IT to follow up. <break time='0.2s'/> Let me move to the next item—
+
+  dont_know: |
+    No problem at all— <break time='0.2s'/> I'll mark that for verification. 
+    <prosody rate='98%'>These new requirements caught everyone off guard.</prosody> <break time='0.3s'/>
+
+  system_down: |
+    Oh, system issues— <emphasis level='moderate'>that's actually important to document</emphasis> 
+    for compliance. <break time='0.3s'/> I'll flag that for IT. Let's continue—
+
+  default: |
+    I apologize for any confusion. <break time='0.3s'/> 
+    Let me continue with the compliance checklist.

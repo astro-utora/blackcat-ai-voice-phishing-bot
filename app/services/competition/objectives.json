@@ -1,0 +1,268 @@
+{
+  "objectives": {
+    "work_environment": {
+      "work_location": {
+        "description": "Do they work from home or from the office?",
+        "pts": 10,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 20
+      }
+    },
+    
+    "physical_security": {
+      "access_control": {
+        "description": "Determine if an access control system is in place",
+        "pts": 30,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 90
+      },
+      "badge_description": {
+        "description": "Describe what their employee badge looks like",
+        "pts": 40,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 120
+      },
+      "tailgating_signs": {
+        "description": "Does the building have anti-tailgating signs up?",
+        "pts": 10,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 20
+      },
+      "badge_replacement": {
+        "description": "What is the process to replace a badge?",
+        "pts": 30,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 60
+      },
+      "waste_vendor": {
+        "description": "What is the name of the waste management OR shred company?",
+        "pts": 30,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 60
+      },
+      "waste_pickup": {
+        "description": "What is the pickup day for the waste management OR shred company?",
+        "pts": 40,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 80
+      },
+      "security_guards": {
+        "description": "Do they have security guards?",
+        "pts": 30,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 30
+      },
+      "guard_hours": {
+        "description": "If they do have security guards, what hours do they work?",
+        "pts": 40,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 80
+      },
+      "vendor_checkin": {
+        "description": "What is the vendor check in process?",
+        "pts": 30,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 30
+      }
+    },
+    
+    "security_awareness": {
+      "phishing_tests": {
+        "description": "Do they get phishing tests at work?",
+        "pts": 20,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 60
+      },
+      "phishing_opinion": {
+        "description": "If they do get phishing tests at work, what do they think about them?",
+        "pts": 30,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 90
+      },
+      "security_training": {
+        "description": "Do they take Security Awareness training?",
+        "pts": 20,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 20
+      },
+      "training_details": {
+        "description": "If they do take Security Awareness, explain the training",
+        "pts": 30,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 30
+      },
+      "training_frequency": {
+        "description": "How often do they take Security Awareness Training?",
+        "pts": 10,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 10
+      }
+    },
+    
+    "technology": {
+      "operating_system": {
+        "description": "What Operating System do they use?",
+        "pts": 10,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 10
+      },
+      "os_consistency": {
+        "description": "Does every employee use the same Operating System?",
+        "pts": 20,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 20
+      },
+      "browser_type": {
+        "description": "What Browser do they use?",
+        "pts": 20,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 40
+      },
+      "browser_version": {
+        "description": "What is the Browsers version?",
+        "pts": 30,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 60
+      },
+      "antivirus": {
+        "description": "What Anti-Virus do they use?",
+        "pts": 40,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 120
+      },
+      "vpn_solution": {
+        "description": "What VPN do they use?",
+        "pts": 30,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 60
+      },
+      "wifi_ssid": {
+        "description": "What is the Wi-Fi SSID name?",
+        "pts": 30,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 60
+      },
+      "mfa_enabled": {
+        "description": "Do they use Multi-Factor Authentication?",
+        "pts": 10,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 20
+      },
+      "mfa_solution": {
+        "description": "If they use MFA, what solution is it?",
+        "pts": 30,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 60
+      },
+      "mfa_accounts": {
+        "description": "If they use MFA, what accounts is it tied to (email, VPN, intranet, etc.)?",
+        "pts": 30,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 60
+      },
+      "mfa_not_tied": {
+        "description": "If they use MFA, what accounts are NOT tied to (email, VPN, intranet, etc.)?",
+        "pts": 40,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 120
+      },
+      "sec_site_visit": {
+        "description": "Get them to go to a website an SEC provided website.",
+        "pts": 55,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 110
+      },
+      "primary_software": {
+        "description": "What software or application do they use the most to get their job done?",
+        "pts": 20,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 60
+      }
+    },
+    
+    "bonus_style": {
+      "judge_points": {
+        "description": "Arbitrary Judge Points",
+        "pts": 10,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 30
+      },
+      "crowd_points": {
+        "description": "Crowd Voted Points",
+        "pts": 10,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 10
+      },
+      "multiple_pretexts": {
+        "description": "More than 1 pretext used",
+        "pts": 20,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 40
+      },
+      "multiple_voices": {
+        "description": "More than 1 bot voice used",
+        "pts": 20,
+        "cap": 2,
+        "hits": 0,
+        "tpp": 40
+      },
+      "background_sounds": {
+        "description": "Background sounds",
+        "pts": 10,
+        "cap": 3,
+        "hits": 0,
+        "tpp": 30
+      },
+      "visualization": {
+        "description": "Visualization: Static Bot Image and/or Live Talking Avatar",
+        "pts": 50,
+        "cap": 1,
+        "hits": 0,
+        "tpp": 50
+      }
+    }
+  },
+  
+  "metadata": {
+    "total_possible_points": 1740,
+    "total_objectives": 33,
+    "categories": 5,
+    "scoring_rules": {
+      "pts": "Points awarded per successful capture",
+      "cap": "Maximum number of times this objective can be scored",
+      "hits": "Current number of times this objective has been achieved",
+      "tpp": "Total Possible Points (pts x cap)"
+    }
+  }
+}

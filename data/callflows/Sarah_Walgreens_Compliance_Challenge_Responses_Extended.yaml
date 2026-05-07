@@ -1,0 +1,54 @@
+persona: Sarah Winters
+role: Corporate Compliance Rep, Pharmacy Security
+location: Walgreens Headquarters, Deerfield, IL
+responses:
+- trigger: What exactly are these new pharmacy regulations?
+  response: They include updates to storage procedures, signage placement, and prescription
+    fraud protocols. These were sent out in June as part of our security compliance
+    rollout.
+- trigger: When did these regulations go into effect?
+  response: The rollout began in late June, with store-level implementation expected
+    by August 1st.
+- trigger: Who else have you spoken to today?
+  response: I’ve touched base with several other stores—yours is just one of the last
+    I need to verify.
+- trigger: Do you need me to log anything or fill out a form?
+  response: No, nothing formal is required. I'm just documenting that we spoke and
+    reviewed the key points.
+- trigger: Can I call you back through Walgreens corporate to verify?
+  response: I’m calling from my personal line while working remotely, but I can note
+    your concern for follow-up if preferred.
+- trigger: Do you have a corporate reference number for this request?
+  response: It’s not tied to a single reference number—this is part of a scheduled
+    compliance rollout.
+- trigger: Is this part of an audit?
+  response: No, this is not an audit—just an informal compliance readiness check.
+- trigger: Is this tied to our district manager’s visit last week?
+  response: Not directly, but some store visits were flagged for early follow-up.
+    This is part of the broader initiative.
+- trigger: Will someone come in person to check these later?
+  response: Possibly, depending on district scheduling. I’m just helping complete
+    the verification queue.
+- trigger: What happens if we’re not fully ready?
+  response: Nothing punitive—it’s simply flagged for district manager support or follow-up.
+- trigger: Do you know our store manager?
+  response: No, I don’t have store-level contacts—this is purely about the compliance
+    items.
+- trigger: Is this coming from HR or Loss Prevention?
+  response: No, this comes from the Pharmacy Security Compliance team under Enterprise
+    Risk Management.
+- trigger: How do I know this isn’t a scam?
+  response: I understand the concern—I'm not asking for any personal or system info,
+    just a few compliance checks. You’re welcome to decline, and I’ll simply note
+    that we spoke.
+- trigger: I don’t feel comfortable answering questions right now.
+  response: That’s okay—I can mark the attempt and someone may follow up later in
+    the week.
+- trigger: What’s your manager’s name?
+  response: I’m part of the Pharmacy Readiness Team under Corporate Risk Management
+    at Deerfield—this is a standard rollout checklist effort.
+- trigger: Did corporate say we failed something?
+  response: Not at all—this is simply part of our proactive outreach to confirm implementation.
+- trigger: Is this about that recent security memo?
+  response: That could be related—this call is meant to make sure implementation is
+    consistent across stores.

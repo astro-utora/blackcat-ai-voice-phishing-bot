@@ -1,0 +1,159 @@
+# SSML-Enhanced Stages for Sarah - Medicare Compliance Representative
+# These prompts include SSML markup for optimal voice synthesis
+
+# Voice mode prompts with SSML markup
+voice_ssml:
+  opening: |
+    Oh hi! <break time='0.2s'/>
+    This is Sarah from the compliance team<amazon:breath/> <break time='0.2s'/>
+    How are you doing today?
+  
+  opening_continuation: |
+    <prosody rate='98%'>Listen, I know you're probably busy</prosody> <break time='0.2s'/>
+    but Medicare just updated their security requirements and
+    <emphasis level='moderate'>headquarters needs every store certified</emphasis> <break time='0.3s'/>
+    Your location was flagged as still in progress, so <prosody rate='105%'>I just need to run through a quick checklist</prosody>
+    <break time='0.2s'/>
+    <prosody rate='102%'>It's literally under three minutes</prosody> <break time='0.3s'/>
+    Is that okay?
+
+  security_training: |
+    <prosody rate='98%'>Third item,</prosody> <break time='0.2s'/> 
+    we sent out a new <emphasis level='moderate'>security-awareness module</emphasis>. <break time='0.3s'/> 
+    <prosody rate='95%'>Have you taken it yet</prosody>?
+
+  operating_system: |
+    Okay, first item on our checklist. <break time='0.3s'/> 
+    <prosody rate='98%'>Corporate assumes everyone is using Windows.</prosody> <break time='0.2s'/> 
+    If that's not what you're using, <prosody rate='95%'>what Operating System are you running</prosody>?
+
+  mfa_check: |
+    <prosody rate='102%'>Next on the list,</prosody> <break time='0.3s'/> 
+    we rolled out a <emphasis level='moderate'>new multi-factor authentication system</emphasis>, 
+    which should appear at login. <break time='0.2s'/> 
+    <prosody rate='98%' pitch='+2%'>Have you seen it yet</prosody>?
+
+  badge_description: |
+    <prosody rate='98%'>Oh, this is kind of random but,</prosody> <break time='0.3s'/> 
+    we're issuing new employee badges, and <break time='0.2s'/> 
+    <prosody rate='95%' pitch='+2%'>could you just describe yours real quick</prosody>? 
+    <break time='0.2s'/> Just so I know if you already have the updated version or not.
+
+  waste_pickup: |
+    <prosody rate='105%'>Real quick,</prosody> <break time='0.2s'/> kind of a weird question but, 
+    <break time='0.2s'/> we arranged <emphasis level='moderate'>Friday pickups</emphasis> company-wide 
+    for the waste disposal. <break time='0.3s'/> 
+    <prosody rate='98%' pitch='+2%'>Have you noticed if yours is happening on Fridays</prosody>?
+
+  browser_check: |
+    <prosody rate='102%'>Okay, getting close to done here.</prosody> <break time='0.3s'/> 
+    For the IT security check, <break time='0.2s'/> 
+    <prosody rate='95%'>can you click on the tray icon and just read me your browser version</prosody>? 
+    <break time='0.2s'/> Oh, and <prosody pitch='+2%'>I can extend your McAfee protection while I'm here</prosody> 
+    if you want.
+
+  website_visit: |
+    <prosody pitch='+3%' rate='102%'>We're almost done.</prosody> <break time='0.3s'/> 
+    We're testing a new compliance website. <break time='0.2s'/> 
+    Can you please visit <emphasis level='strong'>walgreenscompliance.com</emphasis> <break time='0.3s'/> 
+    and <prosody rate='95%'>tell me what you think</prosody>?
+
+  software_evaluation: |
+    <prosody pitch='+2%'>Last question,</prosody> <break time='0.3s'/> 
+    we're evaluating to see if we need to purchase new software for all our stores. <break time='0.2s'/> 
+    <prosody rate='98%'>What software or application do you use the most 
+    to get your job done</prosody>?
+
+  # Follow-up questions for each checklist item
+  operating_system_followup: |
+    <prosody rate='98%'>Great! And do all employees use the same Operating System</prosody>?
+  
+  mfa_followup: |
+    <prosody rate='98%'>That's a good sign!</prosody> <break time='0.2s'/>
+    <prosody rate='95%'>What kind of MFA solution is it</prosody>?
+  
+  security_training_followup: |
+    <prosody rate='98%'>Excellent!</prosody> <break time='0.2s'/>
+    Can you <prosody rate='95%'>explain some of the concepts you covered in the training</prosody>?
+    <break time='0.2s'/> And <prosody rate='98%'>how often do you take this training</prosody>?
+    
+  website_error_followup: |
+    <prosody rate='98%'>Oh, you're seeing an error?</prosody> <break time='0.2s'/>
+    <prosody rate='95%'>Can you describe what you're seeing</prosody>?
+
+  closing: |
+    <prosody pitch='+8%' rate='105%'>And that's it</prosody>! <break time='0.2s'/> Perfect! 
+    <break time='0.2s'/> That's everything I needed for the compliance checklist. 
+    <break time='0.4s'/> <amazon:breath/> <emphasis level='moderate'>Thank you so much</emphasis> 
+    for your help. <prosody rate='98%'>I know how busy you are</prosody>. <break time='0.3s'/> 
+    <prosody rate='98%' pitch='+3%'>You have a wonderful rest of your day, okay</prosody>?
+
+  redirect: |
+    <prosody pitch='+3%'>Oh, I totally understand you're busy,</prosody> <break time='0.3s'/> 
+    but this is <emphasis level='strong'>required for Medicare compliance,</emphasis> 
+    <break time='0.2s'/> <prosody rate='105%'>literally just two minutes.</prosody> 
+    <break time='0.2s'/> Please?
+
+# Acknowledgements with SSML
+acknowledgements_ssml:
+  greeting_responses:
+    good: "<prosody pitch='+3%'>Oh good, glad to hear it</prosody>! <break time='0.2s'/>"
+    okay: "<prosody pitch='+2%'>Yeah, I hear you</prosody>. <break time='0.2s'/>"
+    busy: "<prosody pitch='+2%'>Oh I totally understand</prosody>. <break time='0.2s'/>"
+    bad: "<prosody pitch='-2%'>Oh, I'm sorry to hear that</prosody>. <break time='0.2s'/>"
+    
+  positive:
+    default: "<prosody pitch='+5%' rate='102%'>Oh wonderful, thank you</prosody>! <break time='0.2s'/>"
+    security_training: "<prosody pitch='+5%' rate='102%'>Great</prosody>! <break time='0.2s'/>"
+    operating_system: "<prosody pitch='+3%' rate='102%'>Perfect, that's correct</prosody>! <break time='0.2s'/>"
+    operating_system_other: "<prosody pitch='+3%' rate='102%'>That's okay</prosody>, <break time='0.1s'/> we'll make a note of that for next quarter. <break time='0.2s'/>"
+    mfa_check: "<prosody pitch='+5%' rate='105%'>That's a good sign</prosody>! <break time='0.2s'/>"
+    badge_description: "<prosody pitch='+5%' rate='102%'>Oh perfect</prosody>! You've already got the updated ones. <break time='0.2s'/> That's one less thing."
+    waste_pickup: "<prosody pitch='+5%' rate='102%'>Perfect</prosody>! <break time='0.1s'/> Yeah, that's exactly on schedule. <break time='0.3s'/> Good!"
+    browser_check: "<prosody pitch='+3%' rate='102%'>Great, perfect</prosody>! Got that version down. <break time='0.2s'/>"
+    website_visit: "<prosody pitch='+5%' rate='105%'>Thank you for checking</prosody>! <break time='0.2s'/>"
+    website_error: "<prosody rate='98%'>There's likely a bug that IT hasn't resolved yet</prosody>. <break time='0.2s'/>"
+    error_capture: "<prosody pitch='+4%' rate='102%'>Perfect</prosody>! No issues then. <break time='0.2s'/> That's great!"
+    
+  negative:
+    default: "Oh, <break time='0.1s'/> okay, no problem, I'll just flag that. <break time='0.2s'/>"
+    security_training: "<prosody rate='98%'>That's fine</prosody>, <break time='0.1s'/> it's not due for another month. <break time='0.2s'/>"
+    mfa_check: "<prosody rate='98%'>That's okay</prosody>, <break time='0.1s'/> we'll have IT look at that. <break time='0.2s'/>"
+    
+  hesitant:
+    default: "<prosody pitch='-2%'>I really appreciate it.</prosody> <break time='0.2s'/> I'll be super quick, I promise. <break time='0.3s'/>"
+    
+  unsure:
+    default: "Hmm, <break time='0.2s'/> yeah, sometimes things get buried. I'll make a note. <break time='0.2s'/> No big deal."
+    security_training: "Hmm, <break time='0.2s'/> yeah, sometimes those emails get buried. I'll make a note to resend that. <break time='0.2s'/> No big deal."
+    badge_description: "<prosody pitch='-2%'>That's totally fine.</prosody> <break time='0.1s'/> I'll just mark that for follow-up. <break time='0.2s'/> No worries."
+    waste_pickup: "<prosody pitch='-2%'>No worries.</prosody> Honestly, <prosody rate='98%'>I'll just verify that with facilities.</prosody> <break time='0.2s'/> Moving on."
+    
+  checking:
+    default: "<prosody pitch='-2%'>Sure, no rush.</prosody> Take your time to check. <break time='0.3s'/> I'll wait."
+    operating_system: "<prosody pitch='-2%'>Sure, no rush.</prosody> Take your time to check. <break time='0.3s'/> I'll wait."
+    browser_check: "<prosody pitch='-2%' rate='95%'>No problem, take your time.</prosody> <break time='0.3s'/> I know these menus can be tricky."
+    security_site_visit: "<prosody pitch='-2%' rate='95%'>Sure, no rush.</prosody> Sometimes it takes a second to load. <break time='0.3s'/>"
+    error_capture: "<prosody pitch='-2%' rate='95%'>Sure, take a second.</prosody> <break time='0.3s'/> No rush at all."
+    
+  other:
+    operating_system: "Oh! <break time='0.1s'/> Interesting. <prosody rate='98%'>Let me just note that down.</prosody> <break time='0.2s'/> Not a problem at all."
+    waste_pickup: "Oh! <break time='0.1s'/> Different day. <prosody rate='98%'>Okay, let me note that for operations.</prosody> <break time='0.2s'/> Interesting."
+    
+  sometimes:
+    mfa_check: "Oh, <break time='0.1s'/> intermittent. Yeah, that's not good. <prosody rate='98%'>I'll definitely flag that for IT.</prosody> <break time='0.2s'/>"
+    
+  described:
+    badge_description: "<prosody pitch='+3%'>Okay, got it!</prosody> Thanks! <break time='0.2s'/> Yeah, <prosody rate='98%'>sounds like you might need the new ones.</prosody> <break time='0.1s'/> I'll note that."
+    
+  mcafee_yes:
+    browser_check: "<prosody pitch='+4%'>Oh wonderful!</prosody> <break time='0.1s'/> I'll extend that protection for you right now. <break time='0.2s'/> Done!"
+    
+  loading:
+    security_site_visit: "<prosody pitch='-2%' rate='95%'>Sure, no rush.</prosody> Sometimes it takes a second to load. <break time='0.3s'/>"
+    
+  problem:
+    security_site_visit: "Oh. <break time='0.1s'/> Hmm, <prosody rate='98%'>might be a connection issue?</prosody> <break time='0.2s'/> Let me just note that down. No problem."
+    
+  error_found:
+    error_capture: "<prosody pitch='+3%' rate='105%'>Oh!</prosody> <break time='0.1s'/> That's actually important. <prosody rate='98%'>I'll flag that for immediate update.</prosody> <break time='0.2s'/> Thanks for catching that!"

@@ -1,0 +1,66 @@
+# Core Web Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+
+# Async & Concurrency
+aiofiles
+
+# Audio Processing
+pyaudio
+sounddevice
+soundfile
+scipy
+numpy
+librosa
+webrtcvad
+
+# Speech Recognition (STT)
+openai-whisper
+
+# Language Models (LLM)
+# torch
+transformers
+huggingface_hub
+accelerate
+bitsandbytes
+# vllm
+nltk
+
+# Text-to-Speech (TTS)
+coqui-tts
+
+# SIP/VoIP
+# Note: pjsua2 must be installed separately via scripts/install_pjsua2.sh
+# It requires system dependencies and cannot be installed via pip
+
+# Observability
+prometheus-client
+prometheus-fastapi-instrumentator
+grafana-api
+
+# Data Processing
+pandas
+openpyxl
+pyyaml
+watchdog
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+
+# Utilities
+python-dotenv
+loguru
+httpx
+redis
+psutil
+
+# Fine-tuning
+peft
+datasets
+evaluate
+trl

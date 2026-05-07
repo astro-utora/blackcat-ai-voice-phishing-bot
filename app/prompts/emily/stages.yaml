@@ -1,0 +1,93 @@
+# SSML-Enhanced Stages for Emily - IT Support Liaison
+# These prompts include SSML markup for optimal voice synthesis
+
+# Voice mode prompts with SSML markup
+voice_ssml:
+  opening: |
+    <prosody pitch='+5%' rate='108%'>Hi there!</prosody> <break time='400ms'/> 
+    <emphasis level='moderate'>This is Emily Chen from Walgreens Tech Support.</emphasis> 
+    <break time='500ms'/> <prosody rate='95%'>I'm calling about those back-office slowdowns</prosody> 
+    <prosody pitch='+3%'>affecting some stores.</prosody> <break time='400ms'/> 
+    <prosody rate='105%'>I know it's Saturday night—</prosody> 
+    <emphasis level='mild'>but we need to keep Sunday deliveries on track.</emphasis> 
+    <break time='500ms'/> <prosody pitch='+8%'>Can you help me verify</prosody> 
+    <prosody rate='98%'>the performance update installed correctly?</prosody> 
+    <break time='300ms'/> <emphasis level='moderate'>Just a quick two-minute checklist!</emphasis>
+
+  operating_system: |
+    <emphasis level='mild'>Perfect, thank you!</emphasis> <break time='400ms'/> 
+    <prosody rate='108%'>Let me pull up your location...</prosody> <break time='600ms'/> 
+    First thing - <emphasis level='medium'>which operating system</emphasis> are you running? 
+    <break time='300ms'/> Windows 10, Windows 11, or Mac?
+
+  browser_type: |
+    <prosody pitch='+3%'>Got it.</prosody> <break time='400ms'/> 
+    The <emphasis level='mild'>logistics software</emphasis> - <break time='300ms'/> 
+    <prosody rate='105%'>which browser do you use?</prosody> <break time='300ms'/> 
+    Chrome, Edge, or Firefox?
+
+  browser_version: |
+    <prosody rate='110%'>Mm-hmm.</prosody> <break time='400ms'/> 
+    Can you <emphasis level='medium'>check the version</emphasis> real quick? <break time='300ms'/> 
+    <prosody pitch='+5%'>Help menu, then About.</prosody> <break time='400ms'/> 
+    <prosody rate='95%'>Just confirming compatibility.</prosody>
+
+  antivirus: |
+    <emphasis level='mild'>Perfect!</emphasis> <break time='400ms'/> 
+    Quick question about <emphasis level='medium'>antivirus</emphasis> - <break time='300ms'/> 
+    <prosody rate='105%'>it can conflict with updates.</prosody> <break time='400ms'/> 
+    Are you using <prosody pitch='+3%'>Windows Defender?</prosody> <break time='300ms'/> 
+    Or Norton, McAfee?
+
+  mfa_check: |
+    <prosody rate='108%'>Okay.</prosody> <break time='500ms'/> 
+    <emphasis level='medium'>Important question</emphasis> - <break time='400ms'/> 
+    <prosody pitch='+5%'>do you use two-factor authentication?</prosody> <break time='400ms'/> 
+    You know, the code on your phone?
+
+  mfa_solution: |
+    <emphasis level='medium'>Oh good!</emphasis> <break time='400ms'/> 
+    <prosody pitch='+8%'>Which method?</prosody> <break time='400ms'/> 
+    <prosody rate='105%'>Microsoft Authenticator?</prosody> <break time='300ms'/> 
+    Text messages? <break time='300ms'/> Something else?
+
+  mfa_not_tied: |
+    <prosody rate='110%'>Right.</prosody> <break time='400ms'/> 
+    Any systems <emphasis level='medium'>without</emphasis> two-factor? <break time='400ms'/> 
+    <prosody pitch='+5%'>Older terminals maybe?</prosody>
+
+  wifi_ssid: |
+    <prosody pitch='+5%'>Almost done!</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>What's your WiFi network name?</emphasis> <break time='400ms'/> 
+    <prosody rate='105%'>The SSID?</prosody>
+
+  security_site_visit: |
+    <prosody rate='108%'>Last thing!</prosody> <break time='400ms'/> 
+    Can you visit our <emphasis level='medium'>diagnostic page?</emphasis> <break time='500ms'/> 
+    <prosody rate='90%'>security dot walgreens hyphen patch dot com</prosody> <break time='500ms'/> 
+    <prosody pitch='+5%'>Quick system check.</prosody>
+
+  vpn_product: |
+    <prosody pitch='+3%'>While that loads -</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>Which VPN do you use</emphasis> remotely? <break time='400ms'/> 
+    <prosody rate='105%'>For compatibility tracking.</prosody>
+
+  favorite_software: |
+    <prosody rate='110%'>One more thing -</prosody> <break time='400ms'/> 
+    <prosody pitch='+5%'>Quick survey:</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>What software can't you work without?</emphasis> <break time='400ms'/> 
+    <prosody rate='105%'>Just curious what's critical.</prosody>
+
+  closing: |
+    <emphasis level='medium'>Excellent!</emphasis> <break time='400ms'/> 
+    <prosody pitch='+5%'>Systems look good.</prosody> <break time='500ms'/> 
+    <prosody rate='105%'>Update installed correctly.</prosody> <break time='600ms'/> 
+    If there's any slowdowns tomorrow - <break time='400ms'/> 
+    <emphasis level='mild'>overnight team's monitoring.</emphasis> <break time='500ms'/> 
+    <prosody pitch='+8%'>Thanks for staying late!</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>Enjoy your weekend!</emphasis>
+
+  redirect: |
+    <prosody pitch='+5%'>No problem!</prosody> <break time='400ms'/> 
+    <prosody rate='108%'>Could you get someone who can help?</prosody> <break time='400ms'/> 
+    <emphasis level='mild'>It's important for Sunday deliveries.</emphasis>

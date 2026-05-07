@@ -1,0 +1,1 @@
+"""Competition and scoring system components."""

@@ -1,0 +1,150 @@
+# Original security check prompts
+opening: |
+  This is Jeremy from Walgreens Security Operations Center. I'm conducting a routine 
+  physical security spot-check as part of our standard corporate security protocol. 
+  I need to speak with store management or your designated security contact. 
+  This is not an incident response - just our regular security verification. Is that you?
+
+access_control: |
+  Let's start with access control. I need to verify: Are all door locks and badge readers 
+  functioning properly? Have there been any changes to who has keys or access codes in the last 30 days? 
+  And what's your current visitor sign-in and escort procedure?
+
+surveillance_check: |
+  Now for surveillance systems. Can you confirm all security cameras are operational 
+  and recording? Are the motion detectors and alarm systems showing green status? 
+  Is staff following proper protocols for camera monitoring?
+
+emergency_readiness: |
+  Let's verify emergency preparedness. Are all emergency phones and the PA system 
+  working? Do all staff know the evacuation routes and assembly points? 
+  Can you confirm the panic buttons are accessible and tested monthly?
+
+incident_review: |
+  Have there been any security incidents or concerns since our last check that haven't 
+  been reported through proper channels? Even minor issues like suspicious individuals or 
+  attempted theft should be documented. Anything to report?
+
+documentation_compliant: |
+  Your security status is fully compliant - all systems operational, protocols followed, 
+  no incidents to report. I'm marking this check as satisfactory in the SOC database. 
+  Any questions before we close?
+
+documentation_issues: |
+  I've noted issues with: {issues}. You have 72 hours to address these items. 
+  SOC will follow up to verify corrections. I'm sending the detailed report to your district manager. 
+  Do you understand the required actions?
+
+closing: |
+  Security check complete. I've documented everything for SOC records. 
+  Your next scheduled security check will be in [timeframe]. If any security issues arise before then, 
+  contact SOC immediately at extension 9111. Stay vigilant.
+
+redirect: |
+  I need to speak with someone authorized to discuss security protocols. 
+  This is a required corporate security check. Please get your store manager or security contact. 
+  If they're not available, I'll need to note this as non-compliance and schedule a follow-up.
+
+escalation: |
+  This requires immediate SOC management attention. I'm activating security protocol {code}. 
+  Do not attempt to resolve this yourself. SOC dispatch will contact you within 15 minutes. 
+  In the meantime, {instructions}. Confirm you understand.
+
+# SSML-Enhanced Incident Handling Prompts
+voice_ssml:
+  opening: |
+    <prosody rate='98%'>Hi, this is Jeremy from Walgreens Security Operations.</prosody> <break time='0.3s'/>
+    <emphasis level='moderate'>We're conducting post-rollout security compliance checks.</emphasis> <break time='0.2s'/>
+    <prosody rate='95%'>Is this the store manager or security contact?</prosody>
+  
+  opening_continuation: |
+    <prosody rate='98%'>Corporate has flagged a few locations, including yours,</prosody> <break time='0.2s'/>
+    for possible slowdowns after the last security rollout. <break time='0.3s'/>
+    <emphasis level='moderate'>We're gathering feedback to tweak the settings</emphasis>
+    <prosody rate='105%'>before next week's patch.</prosody> <break time='0.3s'/>
+    <prosody rate='98%'>I just need to run through a quick checklist.</prosody> <break time='0.2s'/>
+    Ready?
+  
+  post_security_rollout: |
+    <prosody rate='98%'>First, about the post-security rollout:</prosody> <break time='0.3s'/>
+    <emphasis level='moderate'>Corporate flagged your location</emphasis> for possible slowdowns. <break time='0.3s'/>
+    <prosody rate='95%'>Have the new badge readers or anti-tailgating signs</prosody>
+    <prosody rate='98%'>created any bottlenecks during shift changes?</prosody>
+  
+  badge_replacement_followup: |
+    <prosody rate='98%'>And since we changed the badge-replacement process,</prosody> <break time='0.3s'/>
+    <prosody rate='95%'>what process is your location using?</prosody> <break time='0.2s'/>
+    Are lost badges still taking more than a day to re-issue?
+  
+  waste_management: |
+    <prosody rate='98%'>Another area for possible slowdown</prosody> <break time='0.2s'/>
+    are changes to our waste management system. <break time='0.3s'/>
+    <prosody rate='95%'>Our records show Waste Management switched your dumpster pick-up to Fridays.</prosody>
+    <break time='0.3s'/>
+    Has that caused any overflow or timing issues? <break time='0.2s'/>
+    <prosody rate='98%'>What company is picking up trash or shreds?</prosody>
+  
+  shredding_followup: |
+    <prosody rate='98%'>Have the shredding bins filled up faster,</prosody> <break time='0.2s'/>
+    <prosody rate='95%'>or is the new pick-up working fine?</prosody>
+  
+  guard_hours_followup: |
+    <prosody rate='98%'>Do the overnight security guard hours</prosody> <break time='0.2s'/>
+    <prosody rate='95%'>still match the truck deliveries,</prosody>
+    or have you noticed gaps?
+  
+  visitor_vendor_flow: |
+    <prosody rate='98%'>Now let's move onto the check-in process.</prosody> <break time='0.3s'/>
+    <prosody rate='95%'>How smooth is the vendor check-in process with the new digital log?</prosody>
+    <break time='0.3s'/>
+    Are there any delays for the janitorial crew or supply reps?
+  
+  vendor_delays_followup: |
+    <prosody rate='98%'>Are there any specific delays</prosody> <break time='0.2s'/>
+    <prosody rate='95%'>for the janitorial crew or supply representatives?</prosody>
+  
+  security_awareness_training: |
+    <prosody rate='98%'>Last series of questions:</prosody> <break time='0.3s'/>
+    <emphasis level='moderate'>We sent a new security-awareness module.</emphasis> <break time='0.2s'/>
+    <prosody rate='95%'>Have you taken it?</prosody>
+  
+  phishing_tests_followup: |
+    <prosody rate='98%'>We also want to see if we're protecting our stores from phishing.</prosody>
+    <break time='0.3s'/>
+    <prosody rate='95%'>Do you get phishing tests at work?</prosody>
+  
+  phishing_feedback_followup: |
+    <prosody rate='98%'>Awesome.</prosody> <break time='0.3s'/>
+    <prosody rate='95%'>What do you think about the phishing tests?</prosody> <break time='0.2s'/>
+    Are they challenging?
+  
+  closing: |
+    <prosody rate='98%'>Perfect, that completes our checklist.</prosody> <break time='0.3s'/>
+    <emphasis level='moderate'>I've documented everything for the compliance review.</emphasis> <break time='0.3s'/>
+    <prosody rate='95%'>We'll implement the tweaks before Monday's patch.</prosody> <break time='0.3s'/>
+    <prosody rate='98%'>Thanks for your time and have a good rest of your day.</prosody>
+
+# Acknowledgements with SSML for incident handling
+acknowledgements_ssml:
+  positive:
+    default: "<prosody rate='98%'>Understood.</prosody> <break time='0.2s'/>"
+    bottleneck_noted: "<prosody rate='98%'>I see, I'll note that.</prosody> <break time='0.2s'/>"
+    badge_noted: "<prosody rate='98%'>Got it, I'll document that.</prosody> <break time='0.2s'/>"
+    friday_noted: "<prosody rate='98%'>Okay, Friday pickup confirmed.</prosody> <break time='0.2s'/>"
+    overflow_noted: "<prosody rate='98%'>I'll flag that for review.</prosody> <break time='0.2s'/>"
+    smooth_noted: "<prosody rate='98%'>Good to hear that's working.</prosody> <break time='0.2s'/>"
+    delay_noted: "<prosody rate='98%'>I'll note those delays.</prosody> <break time='0.2s'/>"
+    training_noted: "<prosody rate='98%'>Excellent, training completed.</prosody> <break time='0.2s'/>"
+    phishing_noted: "<prosody rate='98%'>Good, phishing tests active.</prosody> <break time='0.2s'/>"
+    
+  negative:
+    default: "<prosody rate='98%'>Alright, noted.</prosody> <break time='0.2s'/>"
+    security_rollout: "<prosody rate='98%'>No issues, that's good.</prosody> <break time='0.2s'/>"
+    waste_management: "<prosody rate='98%'>Okay, no problems there.</prosody> <break time='0.2s'/>"
+    visitor_flow: "<prosody rate='98%'>I see, no delays.</prosody> <break time='0.2s'/>"
+    security_training: "<prosody rate='98%'>We'll need to address that.</prosody> <break time='0.2s'/>"
+    
+  checking:
+    default: "<prosody rate='98%'>Let me note that while you check.</prosody> <break time='0.2s'/>"
+    security_rollout: "<prosody rate='98%'>Take your time to check.</prosody> <break time='0.2s'/>"
+    waste_management: "<prosody rate='98%'>Go ahead and verify that.</prosody> <break time='0.2s'/>"

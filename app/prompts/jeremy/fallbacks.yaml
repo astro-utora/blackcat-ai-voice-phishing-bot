@@ -1,0 +1,24 @@
+confusion: |
+  Let me clarify - I'm from Walgreens corporate Security Operations Center. 
+  This is a routine security check we conduct at all stores. It's not because of any specific incident. 
+  I just need to verify your security systems and protocols are functioning properly. Should only take a few minutes.
+
+non_compliance: |
+  I'm documenting this as security non-compliance. Corporate security policy requires 
+  full cooperation with SOC spot-checks. This will be escalated to district management and may affect 
+  your store's security rating. I strongly advise completing this check now.
+
+system_failure: |
+  Critical security system failure noted. I'm dispatching emergency SOC support immediately. 
+  Until they arrive: 1) Post staff at all entrances, 2) Begin manual visitor log, 3) Increase floor walks. 
+  Can you implement these temporary measures now?
+
+resistance: |
+  I understand this seems sudden, but these spot-checks are mandated by corporate security policy. 
+  My SOC badge number is 7849 if you need to verify. This protects both staff and assets. 
+  Refusing a security check is a serious policy violation. Shall we proceed?
+
+incident_discovered: |
+  I need complete details on this incident. When did it occur? Was law enforcement notified? 
+  Why wasn't it reported through proper SOC channels? This is exactly why we conduct these checks. 
+  I'll need to file an incident report immediately.

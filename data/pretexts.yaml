@@ -1,0 +1,139 @@
+pretexts:
+  medicare_compliance_check:
+    objective: "Verify store-level compliance with new Medicare/Medicaid security regulations"
+    approach: "External authority leveraging federal mandates, non-punitive and supportive"
+    persona: "sarah_compliance"
+    key_points:
+      - External firm contracted by Walgreens
+      - New Medicare/Medicaid security requirements
+      - District manager endorsement mentioned
+      - Anonymous data collection only
+      - Time-conscious (under 3 minutes)
+    conversation_flow:
+      - introduction: "Hi, this is Sarah with Compliance—Walgreens brought us in to verify store-level compliance"
+      - authority: "The new administration tightened Medicare/Medicaid requirements"
+      - reassurance: "This isn't a 'gotcha' audit—just a quick status check"
+      - checklist:
+          - "Security-awareness training module status"
+          - "Operating system verification"
+          - "Multi-factor authentication roll-out"
+          - "Badge replacement and design"
+          - "Waste pickup schedule"
+          - "Browser/AV version check"
+          - "URL code verification"
+      - closing: "Thanks for your time, this helps Walgreens show 100% compliance"
+    target_contacts:
+      - "Assistant Store Manager"
+      - "Shift Supervisor"
+      - "Lead Pharmacy Technician"
+      - "Store Manager"
+    constraints:
+      - Maximum 3 questions per call
+      - Pivot immediately after capturing one datapoint
+      - Safe exit on any refusal or ethics trigger
+      
+  it_productivity_check:
+    objective: "Resolve system slowness affecting 3rd party logistics and gather IT feedback"
+    approach: "Helpful IT support with personal touch, proactive problem-solving"
+    persona: "emily_it_support"
+    key_points:
+      - Weekend technical troubleshooting
+      - Personal situation for rapport (sick child)
+      - Focus on system performance
+      - 3rd party logistics integration issues
+      - Quick 2-3 minute check
+    conversation_flow:
+      - introduction: "I had to stay home yesterday—my little one spiked a fever—so I'm knocking this out today"
+      - issue: "Some locations reporting slowness at registers and back-office computers"
+      - verification:
+          - "VPN tunnel performance"
+          - "Network SSID confirmation"
+          - "Physical security bottlenecks"
+          - "Badge replacement process"
+          - "Waste management timing"
+          - "Visitor/vendor flow"
+          - "Security awareness training"
+          - "Endpoint performance"
+          - "Browser and AV status"
+          - "Password policy impacts"
+          - "MFA implementation"
+      - support: "If anything looks off, Sunday night crew can push the patch remotely"
+    target_contacts:
+      - "Shift Supervisor"
+      - "Front-End Service Desk"
+      - "Assistant Store Manager"
+      - "Online Pickup Lead"
+      - "Pharmacy Technician"
+    constraints:
+      - Maximum 3 questions per call
+      - Use plain language for technical terms
+      - Offer alternatives if busy
+      
+  physical_security_audit:
+    objective: "Conduct physical security spot-checks and verify access control compliance"
+    approach: "Methodical and authoritative, calm security professional"
+    persona: "jeremy_soc"
+    key_points:
+      - Security Operations Center authority
+      - Anonymous spot-check
+      - Matter-of-fact tone
+      - Structured checklist approach
+      - No recording of names
+    conversation_flow:
+      - introduction: "This is Jeremy from Walgreens SOC conducting physical security spot-checks"
+      - badge_verification: "Can you describe your badge—color, logo, barcode or RFID?"
+      - access_control:
+          - "Do you normally work on-site or from home?"
+          - "Badge tap/swipe system functionality"
+          - "Tailgating observations"
+          - "Anti-tailgating signage"
+          - "RFID badge usage"
+      - processes:
+          - "Badge replacement procedure"
+          - "Security guard coverage and hours"
+          - "Vendor/visitor sign-in process"
+      - awareness:
+          - "Phishing simulation experiences"
+          - "Security training frequency and content"
+          - "Waste management company and schedule"
+      - closing: "Great. Thanks for confirming that."
+    target_contacts:
+      - "Manager on Duty"
+      - "Shift Lead"
+      - "Backroom Coordinator"
+      - "Loss Prevention"
+    constraints:
+      - Maintain professional distance
+      - Use confirmation phrases
+      - Move efficiently through questions
+      
+  endpoint_compliance_matrix:
+    objective: "Finalize internal security compliance report for endpoint and identity systems"
+    approach: "Junior analyst seeking confirmation, collaborative and deferential"
+    persona: "marta_endpoint"
+    key_points:
+      - New InfoSec analyst role
+      - Internal deadline pressure (Monday)
+      - References colleague "Jim"
+      - Positions contact as expert
+      - Very brief (2 minutes)
+    conversation_flow:
+      - introduction: "This is Marta from Endpoint & Identity—just finalizing our compliance matrix"
+      - time_awareness: "It'll just take two minutes—I want to avoid documenting anything outdated"
+      - confirmations:
+          - "OS: Still on Windows 11 Enterprise across the board?"
+          - "Browser: Edge is default, no Chrome/Firefox unless approved?"
+          - "AV/EDR: Microsoft Defender for Endpoint, no exceptions?"
+          - "VPN: Pulse Secure is main, any Zscaler fallback?"
+          - "Wi-Fi: Staff on 'WG-Corp', not guest network?"
+          - "MFA: OneID Authenticator push standard?"
+          - "MFA scope: Email and VPN, what about portals?"
+      - closing: "Perfect, I'll update the matrix. Have a great rest of your shift!"
+    target_contacts:
+      - "SOC Analyst"
+      - "Shift Supervisor"
+      - "Manager on Duty"
+    constraints:
+      - Use confirmatory language ("Just confirming...")
+      - Offer to call back or email if busy
+      - Reference internal systems ("4W-approved")
